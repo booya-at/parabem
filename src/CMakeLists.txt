@@ -16,6 +16,7 @@ set(CPP_FILES ${CMAKE_SOURCE_DIR}/src/element_influence.cpp
 			  ${CMAKE_SOURCE_DIR}/src/lifting_line.cpp)
 
 add_library(pm STATIC ${CPP_FILES} ${HEADER_FILES})
+target_link_libraries(pm PUBLIC Eigen3::Eigen)
 
 install(TARGETS pm DESTINATION ${CMAKE_INSTALL_PREFIX}/lib)
 if(BUILD_WITH_MPI)
