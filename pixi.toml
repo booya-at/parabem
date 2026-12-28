@@ -24,7 +24,7 @@ eigen = "*"
 numpy = "*"
 matplotlib-base = "*"
 requests = "*"
-# openglider = "*"
+openglider = "*"
 compilers="*"
 
 
