@@ -1,6 +1,6 @@
 [workspace]
 name = "parabem"
-version = "1.0.2"
+version = "1.0.3"
 description = "Add a short description here"
 authors = ["looooo <sppedflyer@gmail.com>"]
 channels = ["conda-forge"]
@@ -14,6 +14,7 @@ build_release = {cmd = ["ninja", "-C", "build", "install"], depends-on = ["confi
 crash = {cmd = ["python", "examples/openglider/crash.py"]}
 shape = {cmd = ["python", "examples/openglider/shape_cl_cd.py"]}
 examples = {cmd = ["python", "examples/run_all.py", "shape", "crash"]}
+set-version = { cmd = ["python", "set_version.py"] }
 
 [dependencies]
 ninja = "*"
